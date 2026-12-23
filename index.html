@@ -326,25 +326,14 @@
       padding: 0.75rem;
     }
 
-    .photo-placeholder {
-      aspect-ratio: 4 / 5;
-      background-color: #ebe8e0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      text-align: center;
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 1.25rem;
-      color: var(--muted);
-    }
-
     .photo-frame img {
       display: block;
       width: 100%;
+      height: auto;
       aspect-ratio: 4 / 5;
+      max-height: 28rem;
       object-fit: cover;
+      object-position: 50% 35%;
       filter: grayscale(100%);
     }
 
@@ -380,7 +369,8 @@
         text-align: left;
       }
       .photo-frame {
-        max-width: none;
+        max-width: 26rem;
+        margin-right: 0;
       }
     }
 
@@ -700,6 +690,8 @@
             decoding="async"
           />
         </div>
+      </div>
+
       <a href="#timings" class="scroll-cue">
         Scroll
         <span class="scroll-line" aria-hidden="true"></span>
