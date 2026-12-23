@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ella & Harry — Saturday 29th May 2027</title>
+  <title>Ella & Harry, Saturday 29th May 2027</title>
   <meta name="description" content="Ella & Harry are getting married on Saturday 29th May 2027 in West Tytherley & Houghton, Hampshire. Timings, directions, details and RSVP." />
   <meta name="robots" content="noindex, nofollow" />
-  <meta property="og:title" content="Ella & Harry — Saturday 29th May 2027" />
+  <meta property="og:title" content="Ella & Harry, Saturday 29th May 2027" />
   <meta property="og:description" content="Ella & Harry are getting married on Saturday 29th May 2027 in West Tytherley & Houghton, Hampshire. Timings, directions, details and RSVP." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -552,98 +552,15 @@
       white-space: nowrap;
     }
 
-    /* RSVP Form */
-    .rsvp-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-    }
-
-    .field label,
-    .field legend {
-      display: block;
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-      color: var(--fg);
-      margin-bottom: 0.5rem;
-    }
-
-    .field .optional {
-      font-weight: 400;
-      color: var(--muted);
-    }
-
-    .field input[type="text"],
-    .field textarea {
+    /* RSVP Embed */
+    .tally-embed {
       width: 100%;
-      border: 1px solid var(--input);
-      border-radius: 2px;
-      background-color: var(--bg);
-      padding: 0.75rem 1rem;
-      font-family: var(--font-sans);
-      font-size: 1rem;
-      color: var(--fg);
     }
 
-    .field input[type="text"]:focus,
-    .field textarea:focus {
-      outline: 2px solid var(--sage);
-      outline-offset: 2px;
-      border-color: var(--sage);
-    }
-
-    .radio-grid {
-      display: grid;
-      gap: 0.75rem;
-    }
-
-    .radio-grid.cols-2 {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    @media (min-width: 640px) {
-      .radio-grid.cols-3 {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .radio-option {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      border: 1px solid var(--input);
-      border-radius: 2px;
-      padding: 0.75rem 1rem;
-      cursor: pointer;
-      font-size: 0.95rem;
-    }
-
-    .radio-option:has(input:checked) {
-      border-color: var(--sage);
-      background-color: var(--sage-soft);
-    }
-
-    .radio-option input {
-      accent-color: var(--sage);
-      width: 1rem;
-      height: 1rem;
-    }
-
-    fieldset {
-      border: none;
-    }
-
-    .form-status {
-      display: none;
-      border-left: 4px solid var(--sage);
-      background-color: var(--sage-soft);
-      padding: 1.25rem 1.5rem;
-      font-size: 0.95rem;
-    }
-
-    .form-status.visible {
+    .tally-embed iframe {
       display: block;
+      width: 100%;
+      border: 0;
     }
 
     /* Contacts & Footer */
@@ -878,7 +795,7 @@
               <p class="placeholder-box">Parking notes to follow.</p>
               <div class="btn-row">
                 <a class="btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=Norman%20Court%2C%20West%20Tytherley%2C%20Hampshire" target="_blank" rel="noopener noreferrer">Google Maps directions</a>
-                <span class="badge-dashed" aria-disabled="true">what3words — to follow</span>
+                <span class="badge-dashed" aria-disabled="true">what3words, to follow</span>
               </div>
               <p>The map link takes you to Norman Court; an exact pin for the door will follow.</p>
             </div>
@@ -983,51 +900,18 @@
           </svg>
         </header>
 
-        <!-- Swap this form for a Tally.so embed when ready to collect live responses -->
-        <form id="rsvp-form" class="rsvp-form" novalidate>
-          <div class="field">
-            <label for="names">Full name(s)</label>
-            <input id="names" name="names" type="text" autocomplete="name" maxlength="200" required />
-          </div>
-
-          <div class="field">
-            <label for="contact">Email or phone number</label>
-            <input id="contact" name="contact" type="text" maxlength="255" required />
-          </div>
-
-          <fieldset class="field">
-            <legend>Attending?</legend>
-            <div class="radio-grid cols-2">
-              <label class="radio-option"><input type="radio" name="attending" value="yes" required />Yes</label>
-              <label class="radio-option"><input type="radio" name="attending" value="no" />No</label>
-            </div>
-          </fieldset>
-
-          <div class="field">
-            <label for="dietary">Dietary requirements or allergies <span class="optional">(optional)</span></label>
-            <textarea id="dietary" name="dietary" rows="3" maxlength="1000"></textarea>
-          </div>
-
-          <fieldset class="field">
-            <legend>Interested in a minibus between the ceremony and reception?</legend>
-            <div class="radio-grid cols-3">
-              <label class="radio-option"><input type="radio" name="minibus" value="yes" />Yes</label>
-              <label class="radio-option"><input type="radio" name="minibus" value="no" />No</label>
-              <label class="radio-option"><input type="radio" name="minibus" value="driving" />Driving</label>
-            </div>
-          </fieldset>
-
-          <div class="field">
-            <label for="song">Song request <span class="optional">(optional)</span></label>
-            <input id="song" name="song" type="text" maxlength="200" />
-          </div>
-
-          <div>
-            <button type="submit" class="btn-primary" style="margin-top: 0;">Send reply</button>
-          </div>
-
-          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
-        </form>
+        <div class="tally-embed">
+          <iframe
+            data-tally-src="https://tally.so/embed/Eq0b22?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+            loading="lazy"
+            width="100%"
+            height="2535"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            title="Ella & Harry - RSVP"
+          ></iframe>
+        </div>
       </div>
     </section>
 
@@ -1080,25 +964,28 @@
   </footer>
 
   <script>
-    const form = document.getElementById('rsvp-form');
-    const status = document.getElementById('form-status');
-
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      const names = document.getElementById('names').value.trim();
-      const contact = document.getElementById('contact').value.trim();
-      const attending = form.querySelector('input[name="attending"]:checked');
-
-      if (!names || !contact || !attending) {
-        status.textContent = 'Please enter your name(s), contact details, and whether you can attend.';
-        status.classList.add('visible');
-        return;
+    var d = document, w = "https://tally.so/widgets/embed.js", v = function () {
+      if (typeof Tally !== "undefined") {
+        Tally.loadEmbeds();
+      } else {
+        d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function (e) {
+          try {
+            if (/^https?:$/.test(new URL(e.dataset.tallySrc, d.baseURI).protocol)) {
+              e.src = e.dataset.tallySrc;
+            }
+          } catch (r) {}
+        });
       }
-
-      status.textContent = 'Thank you, ' + names + '. Your reply has been recorded (preview only — no data sent yet).';
-      status.classList.add('visible');
-      form.reset();
-    });
+    };
+    if (typeof Tally !== "undefined") {
+      v();
+    } else if (d.querySelector('script[src="' + w + '"]') == null) {
+      var s = d.createElement("script");
+      s.src = w;
+      s.onload = v;
+      s.onerror = v;
+      d.body.appendChild(s);
+    }
   </script>
 </body>
 </html>
