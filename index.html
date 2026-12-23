@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <script async src="https://tally.so/widgets/embed.js"></script>
   <style>
     :root {
       --bg: #faf9f6;
@@ -552,15 +553,19 @@
       white-space: nowrap;
     }
 
-    /* RSVP Embed */
-    .tally-embed {
-      width: 100%;
+    /* RSVP Card */
+    .rsvp-card {
+      border: 1px solid var(--border);
+      background-color: var(--card);
+      padding: 2.25rem 1.75rem;
+      text-align: center;
     }
 
-    .tally-embed iframe {
-      display: block;
-      width: 100%;
-      border: 0;
+    .rsvp-copy {
+      max-width: 30rem;
+      margin: 0 auto 1.75rem;
+      color: var(--muted);
+      font-size: 0.98rem;
     }
 
     /* Contacts & Footer */
@@ -658,7 +663,7 @@
         <li><a href="#timings">Timings</a></li>
         <li><a href="#travel">Travel</a></li>
         <li><a href="#details">Details</a></li>
-        <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="#rsvp" data-tally-open="Eq0b22" data-tally-emoji-text="💍" data-tally-emoji-animation="heart-beat" data-tally-auto-close="2000" data-tally-form-events-forwarding="1">RSVP</a></li>
         <li><a href="#contacts">Contacts</a></li>
       </ul>
     </nav>
@@ -676,7 +681,7 @@
             <span class="join">followed by</span>
             Test Lodge at Houghton, Hampshire
           </p>
-          <a href="#rsvp" class="btn-primary">RSVP</a>
+          <a href="#rsvp" class="btn-primary" data-tally-open="Eq0b22" data-tally-emoji-text="💍" data-tally-emoji-animation="heart-beat" data-tally-auto-close="2000" data-tally-form-events-forwarding="1">RSVP</a>
         </div>
 
         <div class="photo-frame">
@@ -900,17 +905,20 @@
           </svg>
         </header>
 
-        <div class="tally-embed">
-          <iframe
-            data-tally-src="https://tally.so/embed/Eq0b22?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
-            loading="lazy"
-            width="100%"
-            height="2535"
-            frameborder="0"
-            marginheight="0"
-            marginwidth="0"
-            title="Ella & Harry - RSVP"
-          ></iframe>
+        <div class="rsvp-card">
+          <p class="rsvp-copy">Please reply by 17 April 2027, including dietary requirements, minibus interest, and song requests.</p>
+          <button
+            type="button"
+            class="btn-primary"
+            style="margin-top: 0;"
+            data-tally-open="Eq0b22"
+            data-tally-emoji-text="💍"
+            data-tally-emoji-animation="heart-beat"
+            data-tally-auto-close="2000"
+            data-tally-form-events-forwarding="1"
+          >
+            Open RSVP form
+          </button>
         </div>
       </div>
     </section>
@@ -962,30 +970,5 @@
     </svg>
     <p class="footer-names">Ella & Harry • 29 May 2027</p>
   </footer>
-
-  <script>
-    var d = document, w = "https://tally.so/widgets/embed.js", v = function () {
-      if (typeof Tally !== "undefined") {
-        Tally.loadEmbeds();
-      } else {
-        d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function (e) {
-          try {
-            if (/^https?:$/.test(new URL(e.dataset.tallySrc, d.baseURI).protocol)) {
-              e.src = e.dataset.tallySrc;
-            }
-          } catch (r) {}
-        });
-      }
-    };
-    if (typeof Tally !== "undefined") {
-      v();
-    } else if (d.querySelector('script[src="' + w + '"]') == null) {
-      var s = d.createElement("script");
-      s.src = w;
-      s.onload = v;
-      s.onerror = v;
-      d.body.appendChild(s);
-    }
-  </script>
 </body>
 </html>
