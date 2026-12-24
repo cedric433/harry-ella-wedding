@@ -317,6 +317,44 @@
       color: var(--primary-fg);
     }
 
+    .cal-links {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+
+    .cal-links a {
+      color: var(--sage);
+      border-bottom: 1px solid rgba(85, 98, 86, 0.35);
+      padding-bottom: 0.1rem;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .cal-links a:hover {
+      color: var(--fg);
+      border-color: var(--fg);
+    }
+
+    .timeline-cal {
+      margin-top: 2.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .timeline-cal .btn-row {
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
     .photo-frame {
       width: 100%;
       max-width: 24rem;
@@ -367,6 +405,9 @@
       }
       .hero-text {
         text-align: left;
+      }
+      .hero-text .cal-links {
+        justify-content: flex-start;
       }
       .photo-frame {
         max-width: 26rem;
@@ -679,10 +720,15 @@
             Test Lodge at Houghton, Hampshire
           </p>
           <a href="#rsvp" class="btn-primary" data-tally-open="Eq0b22" data-tally-emoji-text="💍" data-tally-emoji-animation="heart-beat" data-tally-auto-close="2000" data-tally-form-events-forwarding="1">RSVP</a>
+          <div class="cal-links" aria-label="Add to calendar">
+            <span>Add to calendar:</span>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ella+%26+Harry%27s+Wedding&dates=20270529T133000Z/20270530T000000Z&location=https%3A%2F%2Fmaps.app.goo.gl%2FtKuv9r1XwabB1Fe86&details=Ceremony%20at%20The%20Garden%20House%2C%20Norman%20Court%2C%20West%20Tytherley%2C%20SP5%201NL%0AArrival%3A%202%3A30pm%20%7C%20Ceremony%3A%203%3A00pm%0ANote%3A%20Postcode%20takes%20you%20to%20Norman%20Court%20School%2C%20so%20use%20the%20direct%20pin%3A%0AGoogle%20Maps%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FtKuv9r1XwabB1Fe86%0Awhat3words%3A%20%2F%2F%2Fbills.extensive.whizzing%0A%0AReception%20at%20Test%20Lodge%2C%20Horsebridge%20Road%2C%20Houghton%2C%20SO20%206LY%0AArrival%20drinks%3A%204%3A45pm%20%7C%20Carriages%3A%201%3A00am%0AGoogle%20Maps%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FhSphkmMCjAGk4EHDA%0Awhat3words%3A%20%2F%2F%2Fvibrating.gliding.grove%0A%0AFull%20details%20%26%20RSVP%3A%20https%3A%2F%2Fellaharry.co.uk%2F" target="_blank" rel="noopener noreferrer">Google Calendar</a>
+            <a href="/ella-harry-wedding.ics" download>Apple / Outlook (.ics)</a>
+          </div>
         </div>
         <div class="photo-frame">
           <img
-            src="/IMG-20260718-WA0030.webp"
+            src="/ella%20harry%20proposal%20photo.jpg"
             alt="Ella and Harry proposal photograph"
             width="800"
             height="1000"
@@ -768,6 +814,14 @@
             </div>
           </li>
         </ol>
+
+        <div class="timeline-cal">
+          <p class="eyebrow">Save the date</p>
+          <div class="btn-row">
+            <a class="btn-outline" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ella+%26+Harry%27s+Wedding&dates=20270529T133000Z/20270530T000000Z&location=https%3A%2F%2Fmaps.app.goo.gl%2FtKuv9r1XwabB1Fe86&details=Ceremony%20at%20The%20Garden%20House%2C%20Norman%20Court%2C%20West%20Tytherley%2C%20SP5%201NL%0AArrival%3A%202%3A30pm%20%7C%20Ceremony%3A%203%3A00pm%0ANote%3A%20Postcode%20takes%20you%20to%20Norman%20Court%20School%2C%20so%20use%20the%20direct%20pin%3A%0AGoogle%20Maps%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FtKuv9r1XwabB1Fe86%0Awhat3words%3A%20%2F%2F%2Fbills.extensive.whizzing%0A%0AReception%20at%20Test%20Lodge%2C%20Horsebridge%20Road%2C%20Houghton%2C%20SO20%206LY%0AArrival%20drinks%3A%204%3A45pm%20%7C%20Carriages%3A%201%3A00am%0AGoogle%20Maps%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FhSphkmMCjAGk4EHDA%0Awhat3words%3A%20%2F%2F%2Fvibrating.gliding.grove%0A%0AFull%20details%20%26%20RSVP%3A%20https%3A%2F%2Fellaharry.co.uk%2F" target="_blank" rel="noopener noreferrer">Google Calendar</a>
+            <a class="btn-outline" href="/ella-harry-wedding.ics" download>Apple / Outlook (.ics)</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -795,24 +849,24 @@
           <article class="card">
             <h3>The Garden House</h3>
             <div class="card-body">
-              <p>Norman Court, West Tytherley. Ceremony from 2:30pm.</p>
-              <p class="placeholder-box">Step-by-step route down the estate track to follow.</p>
-              <p class="placeholder-box">Parking notes to follow.</p>
+              <p>Norman Court, West Tytherley, Salisbury, SP5 1NL. Arrival from 2:30pm.</p>
+              <p>Using the postcode alone usually routes to Norman Court School, so please use the pin or what3words link below.</p>
+              <p class="placeholder-box">Step-by-step route down the estate track and parking notes to follow.</p>
               <div class="btn-row">
-                <a class="btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=Norman%20Court%2C%20West%20Tytherley%2C%20Hampshire" target="_blank" rel="noopener noreferrer">Google Maps directions</a>
-                <span class="badge-dashed" aria-disabled="true">what3words, to follow</span>
+                <a class="btn-outline" href="https://maps.app.goo.gl/tKuv9r1XwabB1Fe86" target="_blank" rel="noopener noreferrer">Google Maps pin</a>
+                <a class="btn-outline" href="https://what3words.com/bills.extensive.whizzing" target="_blank" rel="noopener noreferrer">///bills.extensive.whizzing</a>
               </div>
-              <p>The map link takes you to Norman Court; an exact pin for the door will follow.</p>
             </div>
           </article>
 
           <article class="card">
             <h3>Test Lodge</h3>
             <div class="card-body">
-              <p>Horsebridge Road, Houghton. Reception from 4:45pm.</p>
+              <p>Horsebridge Road, Houghton, Stockbridge, SO20 6LY. Reception from 4:45pm.</p>
               <p class="placeholder-box">Parking notes to follow.</p>
               <div class="btn-row">
-                <a class="btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=Test%20Lodge%2C%20Horsebridge%20Road%2C%20Houghton%2C%20Hampshire" target="_blank" rel="noopener noreferrer">Google Maps directions</a>
+                <a class="btn-outline" href="https://maps.app.goo.gl/hSphkmMCjAGk4EHDA" target="_blank" rel="noopener noreferrer">Google Maps pin</a>
+                <a class="btn-outline" href="https://what3words.com/vibrating.gliding.grove" target="_blank" rel="noopener noreferrer">///vibrating.gliding.grove</a>
               </div>
             </div>
           </article>
@@ -972,3 +1026,4 @@
   </footer>
 </body>
 </html>
+```[cite: 12, 13, 14]
