@@ -15,10 +15,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
-  <link rel="icon" href="/eh-favicon.svg" type="image/svg+xml" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" href="/assets/icons/eh-favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
   <script async src="https://tally.so/widgets/embed.js"></script>
 </head>
@@ -59,7 +59,7 @@
         </div>
         <div class="photo-frame">
           <img
-            src="/ella%20harry%20proposal%20photo.jpg"
+            src="/assets/images/proposal.jpg"
             alt="Ella and Harry proposal photograph"
             width="800"
             height="1000"
@@ -177,48 +177,48 @@
         </div>
 
         <div class="card-grid">
-          <article class="card">
+          <article class="card" data-venue="ceremony">
             <h3>The Garden House</h3>
             <div class="card-body">
-              <p>Norman Court, West Tytherley, Salisbury, SP5 1NL. Arrival from 2:30pm.</p>
-              <p>Using the postcode alone usually routes to Norman Court School, so please use the pin or what3words link below.</p>
-              <p class="placeholder-box">Step-by-step route down the estate track and parking notes to follow.</p>
+              <p class="venue-address">Norman Court, West Tytherley, Salisbury, SP5 1NL. Arrival from 2:30pm.</p>
+              <p class="venue-warning">Using the postcode alone usually routes to Norman Court School, so please use the pin or what3words link below.</p>
+              <p class="placeholder-box venue-notes">Step-by-step route down the estate track and parking notes to follow.</p>
               <div class="btn-row">
-                <a class="btn-outline" href="https://maps.app.goo.gl/tKuv9r1XwabB1Fe86" target="_blank" rel="noopener noreferrer">Google Maps pin</a>
-                <a class="btn-outline" href="https://what3words.com/bills.extensive.whizzing" target="_blank" rel="noopener noreferrer">///bills.extensive.whizzing</a>
+                <a class="btn-outline venue-maps" href="https://maps.app.goo.gl/tKuv9r1XwabB1Fe86" target="_blank" rel="noopener noreferrer">Google Maps pin</a>
+                <a class="btn-outline venue-w3w" href="https://what3words.com/bills.extensive.whizzing" target="_blank" rel="noopener noreferrer">///bills.extensive.whizzing</a>
               </div>
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-venue="reception">
             <h3>Test Lodge</h3>
             <div class="card-body">
-              <p>Horsebridge Road, Houghton, Stockbridge, SO20 6LY. Reception from 4:45pm.</p>
-              <p class="placeholder-box">Parking notes to follow.</p>
+              <p class="venue-address">Horsebridge Road, Houghton, Stockbridge, SO20 6LY. Reception from 4:45pm.</p>
+              <p class="placeholder-box venue-notes">Parking notes to follow.</p>
               <div class="btn-row">
-                <a class="btn-outline" href="https://maps.app.goo.gl/hSphkmMCjAGk4EHDA" target="_blank" rel="noopener noreferrer">Google Maps pin</a>
-                <a class="btn-outline" href="https://what3words.com/vibrating.gliding.grove" target="_blank" rel="noopener noreferrer">///vibrating.gliding.grove</a>
+                <a class="btn-outline venue-maps" href="https://maps.app.goo.gl/hSphkmMCjAGk4EHDA" target="_blank" rel="noopener noreferrer">Google Maps pin</a>
+                <a class="btn-outline venue-w3w" href="https://what3words.com/vibrating.gliding.grove" target="_blank" rel="noopener noreferrer">///vibrating.gliding.grove</a>
               </div>
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-card="minibus">
             <h3>Minibus</h3>
             <div class="card-body">
               <p>The reception is around a 15-minute drive from the ceremony. We are looking into arranging a minibus between West Tytherley and Houghton, depending on numbers. Please tell us in your RSVP if you would be interested.</p>
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-card="taxis">
             <h3>Taxis</h3>
             <div class="card-body">
-              <p>Taxis are scarce in rural Hampshire late at night, so please pre-book early for the 1:00am carriages.</p>
+              <p class="taxis-intro">Taxis are scarce in rural Hampshire late at night, so please pre-book early for the 1:00am carriages.</p>
               <ul class="taxi-list">
                 <li><a href="tel:+441632960001"><span>Taxi firm one</span><span class="taxi-num">01632 960 001</span></a></li>
                 <li><a href="tel:+441632960002"><span>Taxi firm two</span><span class="taxi-num">01632 960 002</span></a></li>
                 <li><a href="tel:+441632960003"><span>Taxi firm three</span><span class="taxi-num">01632 960 003</span></a></li>
               </ul>
-              <p>Names and numbers above are placeholders for now.</p>
+              <p class="taxis-footnote">Names and numbers above are placeholders for now.</p>
             </div>
           </article>
         </div>
@@ -240,7 +240,7 @@
           </svg>
         </header>
 
-        <div class="card-grid card-grid--flush">
+        <div class="card-grid card-grid--flush details-grid">
           <article class="card">
             <h3>Dress Code</h3>
             <div class="card-body">
@@ -354,5 +354,106 @@
     </svg>
     <p class="footer-names">Ella & Harry • 29 May 2027</p>
   </footer>
+
+  <script src="/content.js"></script>
+  <script>
+    (function () {
+      const c = window.WEDDING_CONTENT;
+      if (!c) return;
+
+      const setText = (selector, text) => {
+        const el = document.querySelector(selector);
+        if (el && text !== undefined) el.textContent = text;
+      };
+
+      setText('.rsvp-copy', c.rsvp && c.rsvp.note);
+      setText('.gifts-note', c.gifts);
+      setText('[data-card="minibus"] .card-body p', c.minibus);
+      setText('.taxis-intro', c.taxisIntro);
+      setText('.taxis-footnote', c.taxisFootnote);
+
+      if (c.venues) {
+        for (const key of ['ceremony', 'reception']) {
+          const v = c.venues[key];
+          const card = document.querySelector(`[data-venue="${key}"]`);
+          if (!v || !card) continue;
+          const addr = card.querySelector('.venue-address');
+          const warn = card.querySelector('.venue-warning');
+          const notes = card.querySelector('.venue-notes');
+          const maps = card.querySelector('.venue-maps');
+          const w3w = card.querySelector('.venue-w3w');
+          if (addr && v.address) addr.textContent = v.address;
+          if (warn && v.warning) warn.textContent = v.warning;
+          if (notes && v.notes) notes.textContent = v.notes;
+          if (maps && v.mapsUrl) maps.href = v.mapsUrl;
+          if (w3w && v.w3wUrl) w3w.href = v.w3wUrl;
+          if (w3w && v.w3wLabel) w3w.textContent = v.w3wLabel;
+        }
+      }
+
+      const detailsGrid = document.querySelector('.details-grid');
+      if (detailsGrid && Array.isArray(c.details)) {
+        detailsGrid.innerHTML = c.details
+          .map((d) => {
+            const article = document.createElement('article');
+            article.className = 'card';
+            const h3 = document.createElement('h3');
+            h3.textContent = d.title;
+            const body = document.createElement('div');
+            body.className = 'card-body';
+            const p = document.createElement('p');
+            p.textContent = d.text;
+            body.appendChild(p);
+            article.append(h3, body);
+            return article.outerHTML;
+          })
+          .join('');
+      }
+
+      const taxiList = document.querySelector('.taxi-list');
+      if (taxiList && Array.isArray(c.taxis)) {
+        taxiList.innerHTML = c.taxis
+          .map((t) => {
+            const li = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = `tel:${t.tel}`;
+            const nameSpan = document.createElement('span');
+            nameSpan.textContent = t.name;
+            const numSpan = document.createElement('span');
+            numSpan.className = 'taxi-num';
+            numSpan.textContent = t.phone;
+            a.append(nameSpan, numSpan);
+            li.appendChild(a);
+            return li.outerHTML;
+          })
+          .join('');
+      }
+
+      const contactGrid = document.querySelector('.contact-grid');
+      if (contactGrid && Array.isArray(c.contacts)) {
+        contactGrid.innerHTML = c.contacts
+          .map((p) => {
+            const a = document.createElement('a');
+            a.href = `tel:${p.tel}`;
+            a.className = 'contact-card';
+            const role = document.createElement('p');
+            role.className = 'contact-role';
+            role.textContent = p.role;
+            const name = document.createElement('p');
+            name.className = 'contact-name';
+            name.textContent = p.name;
+            const phone = document.createElement('p');
+            phone.className = 'contact-phone';
+            phone.textContent = p.phone;
+            const cta = document.createElement('p');
+            cta.className = 'contact-cta';
+            cta.textContent = 'Tap to call';
+            a.append(role, name, phone, cta);
+            return a.outerHTML;
+          })
+          .join('');
+      }
+    })();
+  </script>
 </body>
 </html>
