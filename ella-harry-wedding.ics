@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ella and Harry//Wedding 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ella-harry-wedding-20270529@ellaharry.co.uk
+DTSTAMP:20261224T130000Z
+DTSTART:20270529T133000Z
+DTEND:20270530T000000Z
+SUMMARY:Ella & Harry's Wedding
+LOCATION:The Garden House\, Norman Court\, West Tytherley\, SP5 1NL (https://maps.app.goo.gl/tKuv9r1XwabB1Fe86)
+URL:https://ellaharry.co.uk/
+DESCRIPTION:Ceremony at The Garden House\, Norman Court\, West Tytherley\, Salisbury\, SP5 1NL\nArrival: 2:30pm | Ceremony: 3:00pm\nNote: Postcode takes you to Norman Court School\, so use the direct pin:\nGoogle Maps: https://maps.app.goo.gl/tKuv9r1XwabB1Fe86\nwhat3words: ///bills.extensive.whizzing\n\nReception at Test Lodge\, Horsebridge Road\, Houghton\, Stockbridge\, SO20 6LY\nArrival drinks: 4:45pm | Carriages: 1:00am\nGoogle Maps: https://maps.app.goo.gl/hSphkmMCjAGk4EHDA\nwhat3words: ///vibrating.gliding.grove\n\nFull details & RSVP: https://ellaharry.co.uk/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Ella & Harry's Wedding tomorrow (arrival 2:30pm at The Garden House)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
